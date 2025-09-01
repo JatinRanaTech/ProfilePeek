@@ -1,5 +1,5 @@
 import './App.css';
-import GithubSearch from './components/GithubSearch';
+import GithubSearch from './Components/GithubSearch';
 
 function App() {
   return (
